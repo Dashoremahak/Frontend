@@ -4,9 +4,153 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Frontend</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- <link rel="stylesheet" href="about.css"> -->
+  <style type="text/tailwindcss">
+      @theme {
+        --color-clifford: #da373d;
+      }
+    </style>
 </head>
 <body>
-    <h1>Frontend Page</h1>
-    <h3><a href="about.html">About page</a></h3>
-</body>
+    <h1 class=" text-blue-500  font-bold">Frontend Page</h1>
+    <h3><a class="text-black bg-grey-100 hover:bg-gray-500 cursor-pointer" ="about.html">About page</a></h3>
+     <h1 class="text-3xl font-bold underline text-clifford">hello world!</h1>
+      <button class="bg-red -500 hover:bg-sky-700 ...">codling siko </button>
+      
+    
+  <div class="bg-sky-400"></div>
+  @theme {
+  --color-mint-500: oklch(0.72 0.11 178);
+}
+<div class="bg-mint-500">
+  <!-- ... -->
+</div>
+
+<html class="dark">
+  <body>
+    <div class="bg-white dark:bg-black">
+      <!-- ... -->
+    </div>
+  </body>
 </html>
+How you add the dark class to the
+
+</html>
+@theme {
+  --font-display: "Satoshi", "sans-serif";
+  --breakpoint-3xl: 120rem;
+  --color-avocado-100: oklch(0.99 0 0);
+  --color-avocado-200: oklch(0.98 0.04 113.22);
+  --color-avocado-300: oklch(0.94 0.11 115.03);
+  --color-avocado-400: oklch(0.92 0.19 114.08);
+  --color-avocado-500: oklch(0.84 0.18 117.33);
+  --color-avocado-600: oklch(0.53 0.12 118.34);
+  --ease-fluid: cubic-bezier(0.3, 0, 0, 1);
+  --ease-snappy: cubic-bezier(0.2, 0, 0, 1);
+  /* ... */
+}
+/*<div class="pt-6 ...">pt-6</div>
+<div class="px-8 ...">px-8</div>
+<div class="mx-8 ...">mx-8</div>
+
+<div class="flex ...">
+  <div class="w-5 ...">w-5/2</div>
+  <div class="w-5 ...">w-5</div>
+</div>
+<div class="w-96 ...">w-96</div>
+<div class="min-w-80 ...">min-w-80</div>
+<div class="h-96 ...">h-96</div>
+<p class="text-sm ...">The quick brown fox ...</p>
+
+<p mahak ="text-lg ...">The quick brown fox ...</p>*/
+<div class="flex flex-row">
+  <div class="basis-64">01</div>//flex basis 
+  <div class="basis-64">02</div>
+  <div class="basis-128">03</div>
+</div>
+01
+02
+03
+<div class="flex flex-col-reverse ...">
+  <div>01</div>
+  <div>02</div>
+  <div>03</div>
+</div>
+/*<div class="flex">
+  <div class="w-14 flex-none ...">01</div>
+  <div class="w-64 flex-1 ...">02</div>
+  <div class="w-32 flex-1 ...">03</div>
+</div>*/
+---------------------------------------------------------------------------------- grid cols 
+
+<div class="grid grid-cols-4 gap-4">
+  <div>01</div>
+  <!-- ... -->
+  <div>09</div>
+</div>
+==============================================================================
+<div class="grid grid-cols-3 gap-4">
+  <div class="...">01</div>
+  <div class="...">02</div>
+  <div class="...">03</div>
+  <div class="col-span-2 ...">04</div>
+  <div class="...">05</div>
+  <div class="...">06</div>
+  <div class="col-span-2 ...">07</div>
+</div>
+-----------------------------------------------------------------------
+<div class="grid grid-flow-col grid-rows-4 gap-4">
+  <div>01</div>
+  <div>02</div>
+  <!-- ... -->
+  <div>09</div>
+</div> 
+---------------------------------------------------------
+<div class="grid grid-flow-col grid-rows-3 gap-4">
+  <div class="row-span-3 ">01</div>
+  <div class="col-span-2 ">02</div>
+  <div class="col-span-2 row-span-2 ">03</div>
+</div>
+---------------------------------------------------------
+<div class="grid grid-flow-row-dense grid-cols-3 grid-rows-3 ">
+  <div class="col-red-2">01</div>
+  <div class="col-span-2">02</div>
+  <div>03</div>
+  <div>04</div>
+  <div>05</div>
+</div>---------------------------------------------------------
+<div class="grid grid-cols-2 gap-4">
+  <div>01</div>
+  <div>02</div>
+  <div>03</div>
+  <div>04</div>
+</div>---------------------------------------------------------
+<div class="flex justify-start ">
+  <div>01</div>
+  <div>02</div>
+  <div>03</div>
+</div>===================================
+<div class="grid justify-items-stretch >
+  <!-- ... -->
+  <div class="justify-self-auto >02</div>
+  <!-- ... -->
+</div>---------------------------------------
+<div class="grid h-56 grid-cols-3 content-start gap-4 ...">
+  <div>01</div>
+  <div>02</div>
+  <div>03</div>
+  <div>04</div>
+  <div>05</div>
+</div>/////////////////////////////////////////////////fornt size chang
+
+
+<p class="font-light ">The quick brown fox </p>
+<p class="font-normal ">The quick brown fox </p>
+<p class="font-medium ">The quick brown fox </p>
+<p class="font-semibold ">The quick brown fox </p>
+<p class="font-bold ">The quick brown fox </p>
+===========================================================
+<p class="underline">The quick brown fox...</p>
+</body>
+      
